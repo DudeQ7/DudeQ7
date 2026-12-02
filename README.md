@@ -19,7 +19,7 @@
 Sysadmin, IT support engineer and plenty more currently levelling up into offensive security.
 
 - 🔭 I'm currently working on **a lot of projects**
-- 🌱 I'm currently learning **offensive security**
+- 🌱 I'm currently learning **offensive security and how to automate processes in my life**
 - ⚡ Fun fact: **Rubber ducky is your best friend when troubleshooting 🦆**
 - 📫 How to reach me: **[linkedin.com/in/pawel-dutkiewicz](https://www.linkedin.com/in/pawel-dutkiewicz-889b922a1/)**
 
@@ -60,7 +60,7 @@ Sysadmin, IT support engineer and plenty more currently levelling up into offens
   <a href="mailto:dutkiewicz.paw@proton.me"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### 📊 GitHub Stats
+### 📊 GitHub Stats(Updated Daily) 
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=DudeQ7&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
